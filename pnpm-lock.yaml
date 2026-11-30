@@ -209,8 +209,8 @@ importers:
         specifier: 3.2.2
         version: 3.2.2(@typescript-eslint/parser@8.74.0(eslint@10.15.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.15.0(jiti@2.7.0))(typescript-eslint@8.74.0(eslint@10.15.0(jiti@2.7.0))(typescript@6.0.3))
       jarallax:
-        specifier: 3.1.0
-        version: 3.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 3.2.0
+        version: 3.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       prettier:
         specifier: 3.10.1
         version: 3.10.1
@@ -1582,8 +1582,8 @@ packages:
   isexe@2.0.0:
     resolution: {integrity: sha512-RHxMLp9lnKHGHRng9QFhRCMbYAcVpn69smSGcq3f36xjgVVWThj4qqLbTLlq7Ssj8B+fIQ1EuCEGI2lKsyQeIw==}
 
-  jarallax@3.1.0:
-    resolution: {integrity: sha512-tO6N/CRcB4OXLMm+ZkuKcuVNXzbhU2SS6gziaPczk3zuVuiUKxYZrL9wrdqmV7lgwGoyu6EUOpvWMgqi8eSCTA==}
+  jarallax@3.2.0:
+    resolution: {integrity: sha512-AJSg7c/eTXiQ7/Qc7VotMOLMtXH/5s41s0Gd4FVsxL1rd1TASz3N84s/DdCoL0heTSzxOnQLDWnRZUXij6gqtg==}
     peerDependencies:
       react: '>=18.0.0'
       react-dom: '>=18.0.0'
@@ -2152,8 +2152,8 @@ packages:
   vfile@6.0.3:
     resolution: {integrity: sha512-KzIbH/9tXat2u30jf+smMwFCsno4wHVdNmzFyL+T/L3UGqqk6JKfVqOFOZEpZSHADH1k40ab6NUIXZq422ov3Q==}
 
-  video-worker@3.1.0:
-    resolution: {integrity: sha512-OyhVS4mmMpopD24eECvmhsXURm5rpofDyTIRIiDfzD2JrdufFer0YaxnR4dXwWzk6k75fTBNp8cY9OuQabHfew==}
+  video-worker@3.1.1:
+    resolution: {integrity: sha512-jd7co/H0eXLgZxLdWl5j/P9QIgny0pQHSYd4k/19juxOqmH2v4RnJaYYHTsfOJWka4ns9cQk3+9L6FkW0+yehA==}
 
   vite@8.3.8:
     resolution: {integrity: sha512-LzOn3h9rG/0vhLdXrV4yJ4QFA9eEoqCl+Yx+kGJd7aB9w6nfNgVHKSYwLPZUHrz4ZGa+t+kXjV9itvcHDLQouA==}
@@ -3526,11 +3526,11 @@ snapshots:
 
   isexe@2.0.0: {}
 
-  jarallax@3.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  jarallax@3.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      video-worker: 3.1.0
+      video-worker: 3.1.1
 
   jiti@2.7.0: {}
 
@@ -4080,7 +4080,7 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.4
 
-  video-worker@3.1.0: {}
+  video-worker@3.1.1: {}
 
   vite@8.3.8(jiti@2.7.0)(yaml@2.9.1):
     dependencies:
