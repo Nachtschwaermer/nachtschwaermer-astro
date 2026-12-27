@@ -219,8 +219,8 @@ importers:
         specifier: 3.2.3
         version: 3.2.3(@typescript-eslint/parser@8.76.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))(typescript-eslint@8.76.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))
       jarallax:
-        specifier: 3.2.0
-        version: 3.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 3.2.1
+        version: 3.2.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       prettier:
         specifier: 3.10.3
         version: 3.10.3
@@ -1549,8 +1549,8 @@ packages:
   isexe@2.0.0:
     resolution: {integrity: sha512-RHxMLp9lnKHGHRng9QFhRCMbYAcVpn69smSGcq3f36xjgVVWThj4qqLbTLlq7Ssj8B+fIQ1EuCEGI2lKsyQeIw==}
 
-  jarallax@3.2.0:
-    resolution: {integrity: sha512-AJSg7c/eTXiQ7/Qc7VotMOLMtXH/5s41s0Gd4FVsxL1rd1TASz3N84s/DdCoL0heTSzxOnQLDWnRZUXij6gqtg==}
+  jarallax@3.2.1:
+    resolution: {integrity: sha512-l4T3SLO7doNsC6a5PPYb34ZQgAOcwBKUtwleVG/5TKDloh+Gus4MmR73A8MU1e6QCq9uH0uWi2Eo0AE0n0nj2Q==}
     peerDependencies:
       react: '>=18.0.0'
       react-dom: '>=18.0.0'
@@ -3486,7 +3486,7 @@ snapshots:
 
   isexe@2.0.0: {}
 
-  jarallax@3.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  jarallax@3.2.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
